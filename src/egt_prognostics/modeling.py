@@ -27,7 +27,7 @@ def run_forecast(frame: pd.DataFrame, horizon: int = 5, seed: int = 42) -> dict:
     )
     model.fit(x_train, y_train)
     pred = model.predict(x_test)
-    persistence = test["egt_mean_lag1"].to_numpy()
+    persistence = test["egt_mean"].to_numpy()
     metrics = {
         "horizon_cycles": int(horizon),
         "mae": float(mean_absolute_error(y_test, pred)),
