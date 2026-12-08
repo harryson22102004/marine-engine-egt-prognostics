@@ -2,7 +2,7 @@
 
 ## Forecasting task
 
-For each engine and cycle t, forecast the mean of the six cylinder exhaust-gas temperatures at t + h, where h is a configurable positive integer horizon. Inputs include current operating point (RPM, load, ambient temperature) and historical EGT summaries.
+For each engine and cycle t, forecast the mean of the six cylinder exhaust-gas temperatures at t + h, where h is a configurable positive integer horizon. Inputs include the currently observed mean EGT, current operating point (RPM, load, ambient temperature) and historical EGT summaries.
 
 ## Leakage controls
 
