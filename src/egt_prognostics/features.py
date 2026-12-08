@@ -22,7 +22,7 @@ def build_supervised(frame: pd.DataFrame, horizon: int = 5) -> tuple[pd.DataFram
     x["target_egt_mean"] = groups["egt_mean"].shift(-horizon)
     x["target_cycle"] = groups["cycle"].shift(-horizon)
     feature_names = [
-        "rpm", "load_pct", "ambient_temp_c", "egt_mean_lag1", "egt_mean_lag3",
+        "rpm", "load_pct", "ambient_temp_c", "egt_mean", "egt_mean_lag1", "egt_mean_lag3",
         "egt_mean_roll10", "egt_std_roll10", "egt_spread_lag1", "egt_trend_10"
     ]
     out = x.dropna(subset=feature_names + ["target_egt_mean"]).copy()
